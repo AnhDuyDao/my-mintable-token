@@ -27,6 +27,30 @@ This project includes:
 
 ---
 
+## 🌐 Deployed Contracts (Sepolia Testnet)
+
+You can view and verify the smart contracts directly on Etherscan:
+
+| Contract                           | Address                                      | Link                                                                                                      |
+| ---------------------------------- | -------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| 💧 **AirDrop Proxy**               | `0x62d2d9575821C576Cea7c6976619e30147CEF60F` | [View on Etherscan](https://sepolia.etherscan.io/address/0x62d2d9575821C576Cea7c6976619e30147CEF60F#code) |
+| 🧩 **AirDrop Implementation (V1)** | `0x17cB996FA45704e983D5E70cCda3F823BC932e7A` | [View on Etherscan](https://sepolia.etherscan.io/address/0x17cB996FA45704e983D5E70cCda3F823BC932e7A#code) |
+| 🪙 **MyMintableToken**             | `0x9ffD62ea8ecE51b0Ad826B980F7E014517D71565` | [View on Etherscan](https://sepolia.etherscan.io/address/0x9ffD62ea8ecE51b0Ad826B980F7E014517D71565#code) |
+
+### 🧠 How to Interact
+
+You can interact directly from Etherscan using **“Write Contract”** and **“Read Contract”** tabs —  
+no need for Hardhat or scripts, just connect with **MetaMask (Sepolia Testnet)**.
+
+Try functions like:
+
+- `updateMerkleRoot`
+- `claim`
+- `balanceOf`
+- `getVersion` (after upgrade)
+
+---
+
 ## 📦 Token Overview
 
 | Property      | Value                                                                       |
