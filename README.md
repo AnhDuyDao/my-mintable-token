@@ -46,8 +46,6 @@ token.burn(50 * 10**18);        // Burn 50 tokens
 
 ---
 
----
-
 ## 📦 AirDrop Overview
 
 | Feature                | Description                 |
@@ -109,41 +107,15 @@ require(MerkleProof.verify(proof, merkleRoot, leaf), "Invalid proof");
 └── README.md
 ```
 
-## 🌳 Generate Merkle Tree Data
+---
 
-To generate the Merkle root and proofs for your whitelist:
+## ⚙️ Setup env
 
-Input files will appear in scripts/Merkle/
+Create .env file based on .env_example
 
-- whitelist.json
+Must set up in order to run
 
-```json
-[
-  { "address": "0xE895Aa5b6d93Ee7D9A6E0800D3F824068CCfb90a", "amount": "100" },
-  { "address": "0xF8Dd68D1559edCDA03Bcd6CDdB667F833EA8aA90", "amount": "100" },
-  { "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC", "amount": "100" },
-  { "address": "0x90F79bf6EB2c4f870365E785982E1f101E93b906", "amount": "100" },
-  { "address": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65", "amount": "100" }
-]
-```
-
-Run scripts/generateMerkleTree.ts
-
-```bash
-npx hardhat run scripts/generateMerkleTree.ts
-```
-
-Then run scripts/exportMerkleTree.ts
-
-```bash
-npx hardhat run scripts/exportMerkleTree.ts
-```
-
-Output files will appear in scripts/Merkle/:
-
-- root.json
-
-- proof.json
+---
 
 ## ⚙️ Setup Instructions
 
@@ -181,6 +153,46 @@ npx hardhat node
 ```bash
 npx hardhat deploy --network localhost
 ```
+
+---
+
+## 🌳 Generate Merkle Tree Data
+
+To generate the Merkle root and proofs for your whitelist:
+
+Input files will appear in scripts/Merkle/
+
+- whitelist.json
+
+```json
+[
+  { "address": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266", "amount": "100" },
+  { "address": "0x70997970C51812dc3A010C7d01b50e0d17dc79C8", "amount": "100" },
+  { "address": "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC", "amount": "100" },
+  { "address": "0x90F79bf6EB2c4f870365E785982E1f101E93b906", "amount": "100" },
+  { "address": "0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65", "amount": "100" }
+]
+```
+
+Run scripts/generateMerkleTree.ts
+
+```bash
+npx hardhat run scripts/generateMerkleTree.ts
+```
+
+Then run scripts/exportMerkleTree.ts
+
+```bash
+npx hardhat run scripts/exportMerkleTree.ts
+```
+
+Output files will appear in scripts/Merkle/:
+
+- root.json
+
+- proof.json
+
+---
 
 ## 💧 Interact with AirDrop
 
